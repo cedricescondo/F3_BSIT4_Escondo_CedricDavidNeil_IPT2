@@ -1,12 +1,15 @@
 const taskInput = document.getElementById("taskInput");
 const addButton = document.getElementById("addButton");
 const taskList = document.getElementById("taskList");
+const taskCount = document.getElementById("taskCount");
 
 let tasks = JSON.parse(localStorage.getItem("tasks")) || [];
 
 function displayTasks() {
 
     taskList.innerHTML = "";
+
+    taskCount.textContent = tasks.length === 1 ? "1 task" : tasks.length + " tasks";
 
     tasks.forEach(function(task, index) {
 
