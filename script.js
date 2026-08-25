@@ -2,6 +2,7 @@ const taskInput = document.getElementById("taskInput");
 const addButton = document.getElementById("addButton");
 const taskList = document.getElementById("taskList");
 const taskCount = document.getElementById("taskCount");
+const darkModeButton = document.getElementById("darkModeButton");
 
 let tasks = JSON.parse(localStorage.getItem("tasks")) || [];
 
@@ -110,3 +111,8 @@ taskInput.addEventListener("keydown", function(event) {
 });
 
 displayTasks();
+
+darkModeButton.addEventListener("click", function() {
+
+document.body.classList.toggle("dark-mode")
+});
